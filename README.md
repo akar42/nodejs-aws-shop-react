@@ -36,3 +36,24 @@ Runs tests in console, in browser or with coverage.
 ### `lint`, `prettier`
 
 Runs linting and formatting for all files in `src` folder.
+
+# Task 2 Summury
+
+## Deployment Links
+
+- **CloudFront URL**: https://d1df06jx63q9vq.cloudfront.net
+- **S3 Website URL**: http://static-shop-app-664473565117-eu-north-1.s3-website.eu-north-1.amazonaws.com
+
+## Added scripts
+
+### `cdk:bootstrap`
+
+Bootstraps AWS CDK in your account/region (run once before first deploy).
+
+### `cdk:deploy`
+
+Builds the app and deploys it to S3 + CloudFront via AWS CDK. Also invalidates CloudFront cache automatically.
+
+### `cdk:destroy`
+
+Destroys all AWS infrastructure (S3 bucket and CloudFront distribution).
